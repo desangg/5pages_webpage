@@ -1,0 +1,40 @@
+*{ 
+    padding: 0;
+    margin:0; 
+    box-sizing: border-box;
+}
+.main{
+    background:url(images/wavy-abstract-shapes.jpg);
+    background-position: center;
+    background-size: cover;
+    min-height:100vh;
+    padding-top: 140px; 
+}
+.navbar{
+    width: 86%;
+    display:flex;
+    margin:auto;
+    padding:5px 0;
+    align-items:center;
+    justify-content: space-between;
+}
+.navbar .logo{
+   width: 200px; 
+}
+
+.nav-links{
+    display: flex;
+    gap: 20px;
+}
+.nav-links a{
+    font-size: 19px;
+    font-weight: bold;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: .3s;
+    
+}
+.nav-links a:hover{
+    color: rgb(174, 88, 191);
+}
